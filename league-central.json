@@ -523,124 +523,124 @@
     "season": 2026,
     "startWeek": 1,
     "endWeek": 14,
-    "throughWeek": 11,
-    "completedThroughWeek": 11,
-    "updatedAt": "2026-11-24T13:03:31.115870+00:00",
-    "updatedLabel": "NOV 24, 2026",
+    "throughWeek": 12,
+    "completedThroughWeek": 12,
+    "updatedAt": "2026-12-01T13:04:56.649594+00:00",
+    "updatedLabel": "DEC 1, 2026",
     "includesInProgress": false,
     "pointBasis": "Official ESPN standings Points For (PF); no live scores, projections or additional bonuses",
     "standings": [
       {
         "teamId": 7,
         "teamName": "IRIGHTI",
-        "pointsFor": 1326.54,
+        "pointsFor": 1469.1799999999998,
         "rank": 1,
-        "gapToLeader": 0.0
-      },
-      {
-        "teamId": 10,
-        "teamName": "New Kind of Kick (16tm,KPR,PPR)",
-        "pointsFor": 1309.84,
-        "rank": 2,
-        "gapToLeader": 16.7
+        "gapToLeader": 0
       },
       {
         "teamId": 16,
         "teamName": "Fantasy Guinball",
-        "pointsFor": 1306.7600000000002,
-        "rank": 3,
-        "gapToLeader": 19.78
+        "pointsFor": 1426.8600000000001,
+        "rank": 2,
+        "gapToLeader": 42.31999999999971
       },
       {
-        "teamId": 9,
-        "teamName": "@ PaperChamp™️",
-        "pointsFor": 1274.84,
+        "teamId": 10,
+        "teamName": "New Kind of Kick (16tm,KPR,PPR)",
+        "pointsFor": 1419.04,
+        "rank": 3,
+        "gapToLeader": 50.13999999999987
+      },
+      {
+        "teamId": 8,
+        "teamName": "MJ DA 🐐 ",
+        "pointsFor": 1412.1799999999998,
         "rank": 4,
-        "gapToLeader": 51.7
+        "gapToLeader": 57
+      },
+      {
+        "teamId": 2,
+        "teamName": "Rolltide ",
+        "pointsFor": 1405.04,
+        "rank": 5,
+        "gapToLeader": 64.13999999999987
       },
       {
         "teamId": 11,
         "teamName": "Speed Kills",
-        "pointsFor": 1265.3400000000001,
-        "rank": 5,
-        "gapToLeader": 61.2
-      },
-      {
-        "teamId": 8,
-        "teamName": "MJ DA 🐐",
-        "pointsFor": 1249.2199999999998,
+        "pointsFor": 1387.88,
         "rank": 6,
-        "gapToLeader": 77.32
+        "gapToLeader": 81.29999999999973
       },
       {
-        "teamId": 2,
-        "teamName": "Rolltide",
-        "pointsFor": 1221.12,
+        "teamId": 9,
+        "teamName": "@ PaperChamp™️",
+        "pointsFor": 1383.08,
         "rank": 7,
-        "gapToLeader": 105.42
+        "gapToLeader": 86.09999999999991
       },
       {
         "teamId": 14,
         "teamName": "Agave Armada",
-        "pointsFor": 1212.12,
+        "pointsFor": 1326.2399999999998,
         "rank": 8,
-        "gapToLeader": 114.42
-      },
-      {
-        "teamId": 6,
-        "teamName": "Canadian Content",
-        "pointsFor": 1192.58,
-        "rank": 9,
-        "gapToLeader": 133.96
+        "gapToLeader": 142.94000000000005
       },
       {
         "teamId": 12,
         "teamName": "Mobgang",
-        "pointsFor": 1190.9199999999998,
-        "rank": 10,
-        "gapToLeader": 135.62
+        "pointsFor": 1287.06,
+        "rank": 9,
+        "gapToLeader": 182.1199999999999
       },
       {
-        "teamId": 15,
-        "teamName": "Average Joes",
-        "pointsFor": 1146.1799999999998,
-        "rank": 11,
-        "gapToLeader": 180.36
+        "teamId": 6,
+        "teamName": "Canadian Content",
+        "pointsFor": 1282.52,
+        "rank": 10,
+        "gapToLeader": 186.65999999999985
       },
       {
         "teamId": 1,
         "teamName": "G🏈ALINERS",
-        "pointsFor": 1098.74,
+        "pointsFor": 1251.48,
+        "rank": 11,
+        "gapToLeader": 217.69999999999982
+      },
+      {
+        "teamId": 15,
+        "teamName": "Average Joes",
+        "pointsFor": 1240.3799999999999,
         "rank": 12,
-        "gapToLeader": 227.8
+        "gapToLeader": 228.79999999999995
       },
       {
         "teamId": 3,
         "teamName": "ShowMeYourTDs !",
-        "pointsFor": 1080.42,
+        "pointsFor": 1174.1200000000001,
         "rank": 13,
-        "gapToLeader": 246.12
+        "gapToLeader": 295.0599999999997
       },
       {
         "teamId": 4,
         "teamName": "DET Knights",
-        "pointsFor": 1042.74,
+        "pointsFor": 1133.5,
         "rank": 14,
-        "gapToLeader": 283.8
+        "gapToLeader": 335.67999999999984
       },
       {
         "teamId": 13,
         "teamName": "Dart Side of the Moon",
-        "pointsFor": 1022.74,
+        "pointsFor": 1085.66,
         "rank": 15,
-        "gapToLeader": 303.8
+        "gapToLeader": 383.51999999999975
       },
       {
         "teamId": 5,
         "teamName": "Showtime",
-        "pointsFor": 990.48,
+        "pointsFor": 1049.88,
         "rank": 16,
-        "gapToLeader": 336.06
+        "gapToLeader": 419.2999999999997
       }
     ],
     "history": [
@@ -660,28 +660,28 @@
             "teamName": "Canadian Content",
             "pointsFor": 141.64,
             "rank": 2,
-            "gapToLeader": 13.72
+            "gapToLeader": 13.720000000000027
           },
           {
             "teamId": 10,
             "teamName": "New Kind of Kick (16tm,KPR,PPR)",
             "pointsFor": 134.7,
             "rank": 3,
-            "gapToLeader": 20.66
+            "gapToLeader": 20.660000000000025
           },
           {
             "teamId": 1,
             "teamName": "G🏈ALINERS",
             "pointsFor": 115.26,
             "rank": 4,
-            "gapToLeader": 40.1
+            "gapToLeader": 40.10000000000001
           },
           {
             "teamId": 7,
             "teamName": "IRIGHTI",
             "pointsFor": 115.2,
             "rank": 5,
-            "gapToLeader": 40.16
+            "gapToLeader": 40.16000000000001
           }
         ]
       },
@@ -698,31 +698,31 @@
           },
           {
             "teamId": 2,
-            "teamName": "Rolltide",
+            "teamName": "Rolltide ",
             "pointsFor": 265.52,
             "rank": 2,
-            "gapToLeader": 6.26
+            "gapToLeader": 6.259999999999991
           },
           {
             "teamId": 16,
             "teamName": "Fantasy Guinball",
             "pointsFor": 247.8,
             "rank": 3,
-            "gapToLeader": 23.98
+            "gapToLeader": 23.97999999999996
           },
           {
             "teamId": 7,
             "teamName": "IRIGHTI",
             "pointsFor": 245.86,
             "rank": 4,
-            "gapToLeader": 25.92
+            "gapToLeader": 25.91999999999996
           },
           {
             "teamId": 1,
             "teamName": "G🏈ALINERS",
             "pointsFor": 234.86,
             "rank": 5,
-            "gapToLeader": 36.92
+            "gapToLeader": 36.91999999999996
           }
         ]
       },
@@ -733,7 +733,7 @@
           {
             "teamId": 10,
             "teamName": "New Kind of Kick (16tm,KPR,PPR)",
-            "pointsFor": 416.06,
+            "pointsFor": 416.05999999999995,
             "rank": 1,
             "gapToLeader": 0
           },
@@ -742,26 +742,26 @@
             "teamName": "IRIGHTI",
             "pointsFor": 370.8,
             "rank": 2,
-            "gapToLeader": 45.26
+            "gapToLeader": 45.259999999999934
           },
           {
             "teamId": 8,
-            "teamName": "MJ DA 🐐",
+            "teamName": "MJ DA 🐐 ",
             "pointsFor": 365.1,
             "rank": 3,
-            "gapToLeader": 50.96
+            "gapToLeader": 50.95999999999992
           },
           {
             "teamId": 2,
-            "teamName": "Rolltide",
+            "teamName": "Rolltide ",
             "pointsFor": 363.28,
             "rank": 4,
-            "gapToLeader": 52.78
+            "gapToLeader": 52.77999999999997
           },
           {
             "teamId": 9,
             "teamName": "@ PaperChamp™️",
-            "pointsFor": 349.68,
+            "pointsFor": 349.67999999999995,
             "rank": 5,
             "gapToLeader": 66.38
           }
@@ -780,31 +780,31 @@
           },
           {
             "teamId": 2,
-            "teamName": "Rolltide",
+            "teamName": "Rolltide ",
             "pointsFor": 523.86,
             "rank": 2,
-            "gapToLeader": 21.06
+            "gapToLeader": 21.059999999999945
           },
           {
             "teamId": 7,
             "teamName": "IRIGHTI",
-            "pointsFor": 495.34,
+            "pointsFor": 495.34000000000003,
             "rank": 3,
-            "gapToLeader": 49.58
+            "gapToLeader": 49.57999999999993
           },
           {
             "teamId": 8,
-            "teamName": "MJ DA 🐐",
+            "teamName": "MJ DA 🐐 ",
             "pointsFor": 470.22,
             "rank": 4,
-            "gapToLeader": 74.7
+            "gapToLeader": 74.69999999999993
           },
           {
             "teamId": 1,
             "teamName": "G🏈ALINERS",
             "pointsFor": 457.48,
             "rank": 5,
-            "gapToLeader": 87.44
+            "gapToLeader": 87.43999999999994
           }
         ]
       },
@@ -815,37 +815,37 @@
           {
             "teamId": 10,
             "teamName": "New Kind of Kick (16tm,KPR,PPR)",
-            "pointsFor": 652.58,
+            "pointsFor": 652.5799999999999,
             "rank": 1,
             "gapToLeader": 0
           },
           {
             "teamId": 2,
-            "teamName": "Rolltide",
+            "teamName": "Rolltide ",
             "pointsFor": 635.4,
             "rank": 2,
-            "gapToLeader": 17.18
+            "gapToLeader": 17.17999999999995
           },
           {
             "teamId": 9,
             "teamName": "@ PaperChamp™️",
-            "pointsFor": 629.08,
+            "pointsFor": 629.0799999999999,
             "rank": 3,
             "gapToLeader": 23.5
           },
           {
             "teamId": 16,
             "teamName": "Fantasy Guinball",
-            "pointsFor": 612.64,
+            "pointsFor": 612.6400000000001,
             "rank": 4,
-            "gapToLeader": 39.94
+            "gapToLeader": 39.93999999999983
           },
           {
             "teamId": 8,
-            "teamName": "MJ DA 🐐",
+            "teamName": "MJ DA 🐐 ",
             "pointsFor": 611.22,
             "rank": 5,
-            "gapToLeader": 41.36
+            "gapToLeader": 41.3599999999999
           }
         ]
       },
@@ -862,31 +862,31 @@
           },
           {
             "teamId": 2,
-            "teamName": "Rolltide",
+            "teamName": "Rolltide ",
             "pointsFor": 734.98,
             "rank": 2,
-            "gapToLeader": 19.28
+            "gapToLeader": 19.279999999999973
           },
           {
             "teamId": 10,
             "teamName": "New Kind of Kick (16tm,KPR,PPR)",
-            "pointsFor": 731.74,
+            "pointsFor": 731.7399999999999,
             "rank": 3,
-            "gapToLeader": 22.52
+            "gapToLeader": 22.520000000000095
           },
           {
             "teamId": 8,
-            "teamName": "MJ DA 🐐",
+            "teamName": "MJ DA 🐐 ",
             "pointsFor": 719.64,
             "rank": 4,
-            "gapToLeader": 34.62
+            "gapToLeader": 34.620000000000005
           },
           {
             "teamId": 7,
             "teamName": "IRIGHTI",
             "pointsFor": 718.74,
             "rank": 5,
-            "gapToLeader": 35.52
+            "gapToLeader": 35.51999999999998
           }
         ]
       },
@@ -904,30 +904,30 @@
           {
             "teamId": 16,
             "teamName": "Fantasy Guinball",
-            "pointsFor": 858,
+            "pointsFor": 858.0000000000001,
             "rank": 2,
-            "gapToLeader": 2.16
+            "gapToLeader": 2.1599999999998545
           },
           {
             "teamId": 10,
             "teamName": "New Kind of Kick (16tm,KPR,PPR)",
-            "pointsFor": 840.96,
+            "pointsFor": 840.9599999999999,
             "rank": 3,
-            "gapToLeader": 19.2
+            "gapToLeader": 19.200000000000045
           },
           {
             "teamId": 7,
             "teamName": "IRIGHTI",
             "pointsFor": 837.96,
             "rank": 4,
-            "gapToLeader": 22.2
+            "gapToLeader": 22.199999999999932
           },
           {
             "teamId": 2,
-            "teamName": "Rolltide",
+            "teamName": "Rolltide ",
             "pointsFor": 825.4,
             "rank": 5,
-            "gapToLeader": 34.76
+            "gapToLeader": 34.75999999999999
           }
         ]
       },
@@ -945,30 +945,30 @@
           {
             "teamId": 16,
             "teamName": "Fantasy Guinball",
-            "pointsFor": 969.28,
+            "pointsFor": 969.2800000000001,
             "rank": 2,
-            "gapToLeader": 13.76
+            "gapToLeader": 13.759999999999877
           },
           {
             "teamId": 7,
             "teamName": "IRIGHTI",
             "pointsFor": 966.76,
             "rank": 3,
-            "gapToLeader": 16.28
+            "gapToLeader": 16.279999999999973
           },
           {
             "teamId": 10,
             "teamName": "New Kind of Kick (16tm,KPR,PPR)",
             "pointsFor": 933.52,
             "rank": 4,
-            "gapToLeader": 49.52
+            "gapToLeader": 49.51999999999998
           },
           {
             "teamId": 8,
-            "teamName": "MJ DA 🐐",
+            "teamName": "MJ DA 🐐 ",
             "pointsFor": 918.12,
             "rank": 5,
-            "gapToLeader": 64.92
+            "gapToLeader": 64.91999999999996
           }
         ]
       },
@@ -988,28 +988,28 @@
             "teamName": "@ PaperChamp™️",
             "pointsFor": 1086.06,
             "rank": 2,
-            "gapToLeader": 29.3
+            "gapToLeader": 29.299999999999955
           },
           {
             "teamId": 16,
             "teamName": "Fantasy Guinball",
             "pointsFor": 1083.64,
             "rank": 3,
-            "gapToLeader": 31.72
+            "gapToLeader": 31.7199999999998
           },
           {
             "teamId": 8,
-            "teamName": "MJ DA 🐐",
+            "teamName": "MJ DA 🐐 ",
             "pointsFor": 1044.62,
             "rank": 4,
-            "gapToLeader": 70.74
+            "gapToLeader": 70.74000000000001
           },
           {
             "teamId": 10,
             "teamName": "New Kind of Kick (16tm,KPR,PPR)",
             "pointsFor": 1043.28,
             "rank": 5,
-            "gapToLeader": 72.08
+            "gapToLeader": 72.07999999999993
           }
         ]
       },
@@ -1022,35 +1022,35 @@
             "teamName": "Fantasy Guinball",
             "pointsFor": 1221.8000000000002,
             "rank": 1,
-            "gapToLeader": 0.0
+            "gapToLeader": 0
           },
           {
             "teamId": 10,
             "teamName": "New Kind of Kick (16tm,KPR,PPR)",
             "pointsFor": 1203.6399999999999,
             "rank": 2,
-            "gapToLeader": 18.16
+            "gapToLeader": 18.16000000000031
           },
           {
             "teamId": 7,
             "teamName": "IRIGHTI",
             "pointsFor": 1201.84,
             "rank": 3,
-            "gapToLeader": 19.96
+            "gapToLeader": 19.960000000000264
           },
           {
             "teamId": 9,
             "teamName": "@ PaperChamp™️",
             "pointsFor": 1172.1399999999999,
             "rank": 4,
-            "gapToLeader": 49.66
+            "gapToLeader": 49.66000000000031
           },
           {
             "teamId": 11,
             "teamName": "Speed Kills",
             "pointsFor": 1151.5800000000002,
             "rank": 5,
-            "gapToLeader": 70.22
+            "gapToLeader": 70.22000000000003
           }
         ]
       },
@@ -1063,35 +1063,76 @@
             "teamName": "IRIGHTI",
             "pointsFor": 1326.54,
             "rank": 1,
-            "gapToLeader": 0.0
+            "gapToLeader": 0
           },
           {
             "teamId": 10,
             "teamName": "New Kind of Kick (16tm,KPR,PPR)",
             "pointsFor": 1309.84,
             "rank": 2,
-            "gapToLeader": 16.7
+            "gapToLeader": 16.700000000000045
           },
           {
             "teamId": 16,
             "teamName": "Fantasy Guinball",
             "pointsFor": 1306.7600000000002,
             "rank": 3,
-            "gapToLeader": 19.78
+            "gapToLeader": 19.779999999999745
           },
           {
             "teamId": 9,
             "teamName": "@ PaperChamp™️",
             "pointsFor": 1274.84,
             "rank": 4,
-            "gapToLeader": 51.7
+            "gapToLeader": 51.700000000000045
           },
           {
             "teamId": 11,
             "teamName": "Speed Kills",
             "pointsFor": 1265.3400000000001,
             "rank": 5,
-            "gapToLeader": 61.2
+            "gapToLeader": 61.19999999999982
+          }
+        ]
+      },
+      {
+        "week": 12,
+        "status": "final",
+        "top5": [
+          {
+            "teamId": 7,
+            "teamName": "IRIGHTI",
+            "pointsFor": 1469.1799999999998,
+            "rank": 1,
+            "gapToLeader": 0
+          },
+          {
+            "teamId": 16,
+            "teamName": "Fantasy Guinball",
+            "pointsFor": 1426.8600000000001,
+            "rank": 2,
+            "gapToLeader": 42.31999999999971
+          },
+          {
+            "teamId": 10,
+            "teamName": "New Kind of Kick (16tm,KPR,PPR)",
+            "pointsFor": 1419.04,
+            "rank": 3,
+            "gapToLeader": 50.13999999999987
+          },
+          {
+            "teamId": 8,
+            "teamName": "MJ DA 🐐 ",
+            "pointsFor": 1412.1799999999998,
+            "rank": 4,
+            "gapToLeader": 57
+          },
+          {
+            "teamId": 2,
+            "teamName": "Rolltide ",
+            "pointsFor": 1405.04,
+            "rank": 5,
+            "gapToLeader": 64.13999999999987
           }
         ]
       }
