@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-01T13:37:17.941236+00:00",
-  "updatedLabel": "DEC 1, 2026",
+  "updatedAt": "2026-12-08T15:46:48.481088+00:00",
+  "updatedLabel": "DEC 8, 2026",
   "claimRules": {
     "timeZone": "America/New_York",
     "mondayAfterGame": {
@@ -120,6 +120,15 @@
       "result": "48.20 points",
       "detail": "Jahmyr Gibbs — highest-scoring starting RB. Claimed, confirmed by Commissioner KD.",
       "claimStatus": "claimed"
+    },
+    {
+      "week": 13,
+      "challenge": "Core Four",
+      "status": "final",
+      "team": "@ PaperChamp™️",
+      "result": "85.58 points",
+      "detail": "Kirk Cousins 21.68 + Jaylen Warren 11.70 + Justin Jefferson 40.90 + Hunter Henry 11.30. Unclaimed, confirmed by Commissioner KD.",
+      "claimStatus": "unclaimed"
     }
   ],
   "specialBonuses": [
