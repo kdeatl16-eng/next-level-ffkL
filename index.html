@@ -242,6 +242,7 @@ font-weight:1000;letter-spacing:.4px;box-shadow:0 10px 25px #0008;max-width:520p
     <thead><tr><th scope="col">Seed</th><th scope="col">Team</th><th scope="col">Playoff status</th></tr></thead>
     <tbody id="playoffs-standings"></tbody>
   </table></div>
+  <div id="playoffs-primetime" class="lc-panel" hidden></div>
   <h3>Championship bracket</h3>
   <div id="playoffs-rounds" class="lc-matchups"></div>
 </section>
@@ -777,6 +778,22 @@ font-weight:1000;letter-spacing:.4px;box-shadow:0 10px 25px #0008;max-width:520p
         `<tr><td>${esc(t.seed)}</td><td>${esc(t.name)}</td><td>${esc(status.get(t.teamId))}</td></tr>`
       ).join('');
       const renderTeam = t => `#${esc(t.seed)} ${esc(t.name)}`;
+      const spotlight = document.getElementById('playoffs-primetime');
+      const picks = (playoffs.primetime || []).slice().sort((a,b) => b.week-a.week);
+      spotlight.hidden = !picks.length;
+      spotlight.innerHTML = picks.map(pick => {
+        const game = playoffs.rounds.find(r => r.week === pick.week)?.games.find(g =>
+          g.home?.teamId === pick.homeTeamId && g.away?.teamId === pick.awayTeamId);
+        if (!game) return '';
+        const final = ['HOME','AWAY','TIE'].includes(game.winner);
+        const home = final ? game.home.score : pick.homeProjected;
+        const away = final ? game.away.score : pick.awayProjected;
+        const scores = home == null || away == null ? '' :
+          ` · ${final ? 'Final' : 'ESPN projections'}: ${Number(away).toFixed(2)}–${Number(home).toFixed(2)}`;
+        return `<div class="lc-panel-head"><h3>🏈 Week ${esc(pick.week)} Playoff Primetime</h3>` +
+          `<p><strong>${renderTeam(game.away)} at ${renderTeam(game.home)}</strong>${scores}</p>` +
+          `<p>${esc(pick.reason)}</p></div>`;
+      }).join('');
       document.getElementById('playoffs-rounds').innerHTML = playoffs.rounds.map(round =>
         `<article class="lc-matchup-card"><div><h3>Week ${esc(round.week)} · ${esc(round.title)}</h3>` +
         (round.games.length ? round.games.map(g => {
