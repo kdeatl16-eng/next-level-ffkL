@@ -219,7 +219,7 @@ font-weight:1000;letter-spacing:.4px;box-shadow:0 10px 25px #0008;max-width:520p
 <a href="https://www.leaguesafe.com/join/4385897/2k26-next-level-ffkl-est2k14" target="_blank">💰 PAY LEAGUE DUES</a>
 <a href="https://fantasy.espn.com/football/league/join?leagueId=179274&amp;inviteId=58ff89a2-a40d-422f-8414-ad7f7182d910" target="_blank">🏈 JOIN ESPN LEAGUE</a>
 </div></header>
-<nav><a class="league-central-nav" href="#primetime">Primetime</a><a class="league-central-nav" href="#league-central">League Central</a><a class="league-central-nav" href="#mvp-race">MVP Race</a><a class="league-central-nav" href="#fantasy-tv">Fantasy TV</a><a class="history-nav" href="#commissioner">Commissioner</a><a class="history-nav" href="#history">Hall of Champions</a><a class="history-nav" href="#belt">Championship Belt</a><a href="#dues">Dues</a><a href="#owners">Owners</a><a href="#voting">Voting</a><a href="#trades">Trades</a><a href="#keepers">Keepers</a><a href="#bonuses">Bonuses</a><a href="#payouts">Payouts</a><a href="#authority">Commissioner</a><a href="#weekly-wheel">Weekly Wheel</a></nav>
+<nav><a class="league-central-nav" href="#primetime">Primetime</a><a class="league-central-nav" href="#league-central">League Central</a><a class="league-central-nav" href="#mvp-race">MVP Race</a><a class="league-central-nav" href="#playoffs">Playoffs</a><a class="league-central-nav" href="#fantasy-tv">Fantasy TV</a><a class="history-nav" href="#commissioner">Commissioner</a><a class="history-nav" href="#history">Hall of Champions</a><a class="history-nav" href="#belt">Championship Belt</a><a href="#dues">Dues</a><a href="#owners">Owners</a><a href="#voting">Voting</a><a href="#trades">Trades</a><a href="#keepers">Keepers</a><a href="#bonuses">Bonuses</a><a href="#payouts">Payouts</a><a href="#authority">Commissioner</a><a href="#weekly-wheel">Weekly Wheel</a></nav>
 <main>
 <!-- PRIMETIME_START -->
 <style>
@@ -234,14 +234,25 @@ font-weight:1000;letter-spacing:.4px;box-shadow:0 10px 25px #0008;max-width:520p
 <!-- PRIMETIME_END -->
 
 <!-- LEAGUE_CENTRAL_START -->
+<section id="playoffs" aria-labelledby="playoffs-title">
+  <h2 id="playoffs-title">🏆 2026 Championship Playoffs</h2>
+  <p id="playoffs-sync">Loading the ESPN championship bracket…</p>
+  <div id="playoffs-rounds" class="lc-matchups"></div>
+</section>
 <section id="league-central">
 <div class="lc-kicker">Next Level FFKL • ESPN Sync</div>
 <h2 class="lc-title">🏈 LEAGUE <span>CENTRAL</span></h2>
 <p class="lc-sub" id="lcSub">Your commissioner dashboard for the 2026 season: current ESPN standings, Week 3 matchup projections, and the latest league activity in one place.</p>
 <div class="lc-sync" id="lcSync"><span class="lc-dot"></span> <span id="lcSyncText">AUTO SYNC • UPDATED SEP 23, 2026</span></div>
+<div class="lc-kpis" aria-label="2026 regular-season awards">
+<a class="lc-kpi" href="#mvp-race"><span>🏆 2026 REGULAR-SEASON MVP</span><strong>IRIGHTI</strong><span>1,700.94 official PF · 29.84 ahead of Rolltide</span></a>
+<div class="lc-kpi"><span>WEEK 14 NAIL BITER</span><strong>IRIGHTI</strong><span>111.44–109.14 over PaperChamp · Claim unconfirmed</span></div>
+<a class="lc-kpi" href="#primetime"><span>WEEK 14 PRIMETIME</span><strong>Average Joes</strong><span>118.44–83.08 over Mobgang</span></a>
+<a class="lc-kpi" href="#playoffs"><span>2026 CHAMPIONSHIP PLAYOFFS</span><strong>View bracket</strong><span>Opening round and first-round byes</span></a>
+</div>
 <div class="lc-kpis">
 <div class="lc-kpi"><strong id="lcTeamCount">16</strong><span>League Teams</span></div>
-<div class="lc-kpi"><strong id="lcCurrentWeek">3</strong><span>Current Week</span></div>
+<div class="lc-kpi"><strong id="lcCurrentWeek">15</strong><span id="lcCurrentWeekLabel">ESPN Week</span></div>
 <div class="lc-kpi"><strong id="lcKeeperCount">2</strong><span>Keepers Per Team</span></div>
 <div class="lc-kpi"><strong id="lcHfa">+2 / +3</strong><span>Reg / Playoff HFA</span></div>
 </div>
@@ -253,7 +264,7 @@ font-weight:1000;letter-spacing:.4px;box-shadow:0 10px 25px #0008;max-width:520p
 </div>
 <div class="lc-stack">
 <div class="lc-panel">
-<div class="lc-panel-head"><h3 id="lcMatchupTitle">⚔️ Week 3 Matchups</h3><p>ESPN projected points from the latest sync.</p></div>
+<div class="lc-panel-head"><h3 id="lcMatchupTitle">⚔️ Week 14 Final Scores</h3><p id="lcMatchupNote">Official ESPN results.</p></div>
 <div class="lc-matchups" id="lcMatchups"><article class="lc-matchup-card"><div class="lc-team"><span>Showtime</span><strong>103.93</strong></div><div class="lc-vs">VS</div><div class="lc-team"><span>G🏈ALINERS</span><strong>120.63</strong></div></article><article class="lc-matchup-card"><div class="lc-team"><span>Canadian Content</span><strong>118.46</strong></div><div class="lc-vs">VS</div><div class="lc-team"><span>DET Knights</span><strong>95.33</strong></div></article><article class="lc-matchup-card"><div class="lc-team"><span>New Kind of Kick (16tm,KPR,PPR)</span><strong>121.16</strong></div><div class="lc-vs">VS</div><div class="lc-team"><span>Dart Side of the Moon</span><strong>101.98</strong></div></article><article class="lc-matchup-card"><div class="lc-team"><span>Rolltide</span><strong>119.46</strong></div><div class="lc-vs">VS</div><div class="lc-team"><span>Fantasy Guinball</span><strong>103.43</strong></div></article><article class="lc-matchup-card"><div class="lc-team"><span>@ PaperChamp™️</span><strong>120.97</strong></div><div class="lc-vs">VS</div><div class="lc-team"><span>ShowMeYourTDs !</span><strong>108.50</strong></div></article><article class="lc-matchup-card"><div class="lc-team"><span>Speed Kills</span><strong>109.52</strong></div><div class="lc-vs">VS</div><div class="lc-team"><span>MJ DA 🐐</span><strong>117.44</strong></div></article><article class="lc-matchup-card"><div class="lc-team"><span>Agave Armada</span><strong>119.60</strong></div><div class="lc-vs">VS</div><div class="lc-team"><span>Mobgang</span><strong>110.43</strong></div></article><article class="lc-matchup-card"><div class="lc-team"><span>IRIGHTI</span><strong>114.98</strong></div><div class="lc-vs">VS</div><div class="lc-team"><span>Average Joes</span><strong>113.92</strong></div></article></div>
 </div>
 <div class="lc-panel">
@@ -736,20 +747,39 @@ font-weight:1000;letter-spacing:.4px;box-shadow:0 10px 25px #0008;max-width:520p
   const rec = x => `${x.wins}-${x.losses}${x.ties ? '-' + x.ties : ''}`;
   window.renderLeagueCentral = function renderLeagueCentral(d){
     if(!d || !Array.isArray(d.standings)) return;
+    const playoffs = d.playoffs;
+    if (playoffs && Array.isArray(playoffs.rounds)) {
+      document.getElementById('playoffs-sync').textContent =
+        'ESPN championship bracket · Updated ' + playoffs.updatedLabel;
+      const renderTeam = t => `#${esc(t.seed)} ${esc(t.name)}`;
+      document.getElementById('playoffs-rounds').innerHTML = playoffs.rounds.map(round =>
+        `<article class="lc-matchup-card"><div><h3>Week ${esc(round.week)} · ${esc(round.title)}</h3>` +
+        (round.games.length ? round.games.map(g => {
+          const final = ['HOME','AWAY','TIE'].includes(g.winner);
+          const score = t => Number(t.score).toFixed(2);
+          return `<p>${renderTeam(g.home)}` +
+            (g.away ? ` vs ${renderTeam(g.away)}` : ' · First-round bye') +
+            (g.away && final ? ` · Final: ${score(g.home)}–${score(g.away)}` : '') + '</p>';
+        }).join('') : '<p>Matchups pending on ESPN.</p>') + '</div></article>'
+      ).join('');
+    }
     if(window.renderMvpRace && d.mvpRace) window.renderMvpRace(d.mvpRace);
     if(window.renderPrimetime) window.renderPrimetime(d);
     const week = Number(d.currentWeek || 0);
-    const prevWeek = Math.max(0, week - 1);
+    const complete = d.regularSeasonComplete === true;
+    const prevWeek = complete ? week : Math.max(0, week - 1);
     document.getElementById('lcSub').textContent =
-      `Your commissioner dashboard for the ${d.season} season: current ESPN standings, Week ${week} matchup projections, and the latest league activity in one place.`;
+      complete ? `Final ${d.season} regular-season standings, Week ${week} results, and the latest league activity. See the Playoffs section for the championship bracket.` : `Current ESPN standings, Week ${week} matchup projections, and the latest league activity.`;
     document.getElementById('lcSyncText').textContent = `AUTO SYNC • UPDATED ${d.updatedLabel || 'RECENTLY'}`;
     document.getElementById('lcTeamCount').textContent = d.teamCount ?? d.standings.length;
-    document.getElementById('lcCurrentWeek').textContent = week;
+    document.getElementById('lcCurrentWeek').textContent = d.espnCurrentWeek || week;
+    document.getElementById('lcCurrentWeekLabel').textContent = complete ? 'ESPN Playoff Week' : 'Current Week';
     document.getElementById('lcKeeperCount').textContent = d.keepersPerTeam ?? 2;
     document.getElementById('lcHfa').textContent = `+${d.regularSeasonHFA ?? 2} / +${d.playoffHFA ?? 3}`;
     document.getElementById('lcStandingsNote').textContent =
       prevWeek ? `Ordered by ESPN playoff seed through Week ${prevWeek}.` : 'Ordered by ESPN playoff seed.';
-    document.getElementById('lcMatchupTitle').textContent = `⚔️ Week ${week} Matchups`;
+    document.getElementById('lcMatchupTitle').textContent = `⚔️ Week ${week} ${complete ? 'Final Scores' : 'Matchups'}`;
+    document.getElementById('lcMatchupNote').textContent = complete ? 'Official ESPN results.' : 'ESPN projected points from the latest sync.';
 
     document.getElementById('lcStandingsBody').innerHTML = d.standings.map(x =>
       `<tr${Number(x.playoffSeed)<=6?' class="lc-playoff"':''}>`+
@@ -759,8 +789,8 @@ font-weight:1000;letter-spacing:.4px;box-shadow:0 10px 25px #0008;max-width:520p
 
     document.getElementById('lcMatchups').innerHTML = (d.matchups||[]).map(m =>
       `<article class="lc-matchup-card"><div class="lc-team"><span>${esc(m.home)}</span>`+
-      `<strong>${Number(m.homeProjected||0).toFixed(2)}</strong></div><div class="lc-vs">VS</div>`+
-      `<div class="lc-team"><span>${esc(m.away)}</span><strong>${Number(m.awayProjected||0).toFixed(2)}</strong></div></article>`
+      `<strong>${Number((m.status==='final'?m.homeScore:m.homeProjected)||0).toFixed(2)}</strong></div><div class="lc-vs">VS</div>`+
+      `<div class="lc-team"><span>${esc(m.away)}</span><strong>${Number((m.status==='final'?m.awayScore:m.awayProjected)||0).toFixed(2)}</strong></div></article>`
     ).join('');
 
     document.getElementById('lcMoves').innerHTML = (d.moves||[]).map(m =>
@@ -833,7 +863,7 @@ font-weight:1000;letter-spacing:.4px;box-shadow:0 10px 25px #0008;max-width:520p
  function draw(){
   const week=Number(select.value), checkpoint=race.history.find(h=>Number(h.week)===week); if(!checkpoint)return;
   const rows=checkpoint.top5.slice(0,5), lead=rows[0];if(!lead)return;
-  document.getElementById('mvpLeader').innerHTML=`<div><small>${checkpoint.status==='final'?'CHECKPOINT LEADER':'CURRENT LEADER'}</small><h3>${esc(lead.teamName)}</h3></div><div><strong>${num(lead.pointsFor)}</strong><span>TOTAL POINTS FOR</span></div>`;
+  document.getElementById('mvpLeader').innerHTML=`<div><small>${checkpoint.status==='final' && week===14 && Number(race.completedThroughWeek)===14 ? (rows[1]?.rank===1?'REGULAR-SEASON CO-MVP':'REGULAR-SEASON MVP WINNER') : checkpoint.status==='final'?'CHECKPOINT LEADER':'CURRENT LEADER'}</small><h3>${esc(lead.teamName)}</h3></div><div><strong>${num(lead.pointsFor)}</strong><span>TOTAL POINTS FOR</span></div>`;
   document.getElementById('mvpRows').innerHTML=rows.map(r=>`<tr><td>#${r.rank}</td><td>${esc(r.teamName)}<div class="mvp-meter"><i style="width:${Math.max(0,Math.min(100,Number(r.pointsFor)/Number(lead.pointsFor)*100))}%"></i></div></td><td>${num(r.pointsFor)}</td><td>${Number(r.gapToLeader)===0?'—':num(r.gapToLeader)}</td></tr>`).join('');
   const status=document.getElementById('mvpStatus'); status.classList.toggle('mvp-live',checkpoint.status!=='final');
   status.textContent=checkpoint.status==='final'?`Official ESPN Points For through Week ${week}.`:`Week ${week} in progress • includes points scored so far and league home-field scoring. These are actual points, not projections.`;
