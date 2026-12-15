@@ -2322,6 +2322,16 @@
         "name": "Agave Armada",
         "seed": 6
       }
+    ],
+    "primetime": [
+      {
+        "week": 15,
+        "homeTeamId": 15,
+        "awayTeamId": 14,
+        "homeProjected": 119.65865606,
+        "awayProjected": 110.59321564,
+        "reason": "Closest ESPN projection among the opening-round games."
+      }
     ]
   }
 }
