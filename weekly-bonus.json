@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-08T15:46:48.481088+00:00",
-  "updatedLabel": "DEC 8, 2026",
+  "updatedAt": "2026-12-15T15:06:34.892180+00:00",
+  "updatedLabel": "DEC 15, 2026",
   "claimRules": {
     "timeZone": "America/New_York",
     "mondayAfterGame": {
@@ -129,6 +129,14 @@
       "result": "85.58 points",
       "detail": "Kirk Cousins 21.68 + Jaylen Warren 11.70 + Justin Jefferson 40.90 + Hunter Henry 11.30. Unclaimed, confirmed by Commissioner KD.",
       "claimStatus": "unclaimed"
+    },
+    {
+      "week": 14,
+      "challenge": "Nail Biter",
+      "status": "final",
+      "team": "IRIGHTI",
+      "result": "2.30-point win",
+      "detail": "111.44–109.14 vs @ PaperChamp™️. Smallest official winning margin. Claim status not confirmed."
     }
   ],
   "specialBonuses": [
