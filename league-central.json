@@ -2222,7 +2222,7 @@
   "regularSeasonComplete": true,
   "playoffs": {
     "season": 2026,
-    "updatedLabel": "DEC 15, 2026",
+    "updatedLabel": "DEC 22, 2026",
     "rounds": [
       {
         "week": 15,
@@ -2233,7 +2233,7 @@
               "teamId": 7,
               "name": "IRIGHTI",
               "seed": 1,
-              "score": 0
+              "score": 94.38
             },
             "away": null,
             "winner": "UNDECIDED"
@@ -2243,21 +2243,52 @@
               "teamId": 4,
               "name": "DET Knights",
               "seed": 4,
-              "score": 0
+              "score": 107.5
             },
             "away": {
               "teamId": 2,
               "name": "Rolltide",
               "seed": 5,
-              "score": 0
+              "score": 102.58
             },
-            "winner": "UNDECIDED"
+            "winner": "HOME"
           },
           {
             "home": {
               "teamId": 15,
               "name": "Average Joes",
               "seed": 3,
+              "score": 125.46
+            },
+            "away": {
+              "teamId": 14,
+              "name": "Agave Armada",
+              "seed": 6,
+              "score": 134.06
+            },
+            "winner": "AWAY"
+          },
+          {
+            "home": {
+              "teamId": 10,
+              "name": "New Kind of Kick",
+              "seed": 2,
+              "score": 94.78
+            },
+            "away": null,
+            "winner": "UNDECIDED"
+          }
+        ]
+      },
+      {
+        "week": 16,
+        "title": "Semifinals",
+        "games": [
+          {
+            "home": {
+              "teamId": 7,
+              "name": "IRIGHTI",
+              "seed": 1,
               "score": 0
             },
             "away": {
@@ -2275,15 +2306,15 @@
               "seed": 2,
               "score": 0
             },
-            "away": null,
+            "away": {
+              "teamId": 4,
+              "name": "DET Knights",
+              "seed": 4,
+              "score": 0
+            },
             "winner": "UNDECIDED"
           }
         ]
-      },
-      {
-        "week": 16,
-        "title": "Semifinals",
-        "games": []
       },
       {
         "week": 17,
@@ -2331,6 +2362,14 @@
         "homeProjected": 119.65865606,
         "awayProjected": 110.59321564,
         "reason": "Closest ESPN projection among the opening-round games."
+      },
+      {
+        "week": 16,
+        "homeTeamId": 10,
+        "awayTeamId": 4,
+        "homeProjected": 103.80098756,
+        "awayProjected": 107.95431676,
+        "reason": "Closest ESPN pregame projection among the semifinal matchups."
       }
     ]
   }
