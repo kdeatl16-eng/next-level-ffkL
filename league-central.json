@@ -2222,7 +2222,7 @@
   "regularSeasonComplete": true,
   "playoffs": {
     "season": 2026,
-    "updatedLabel": "DEC 22, 2026",
+    "updatedLabel": "DEC 29, 2026",
     "rounds": [
       {
         "week": 15,
@@ -2289,37 +2289,53 @@
               "teamId": 7,
               "name": "IRIGHTI",
               "seed": 1,
-              "score": 0
+              "score": 122.88
             },
             "away": {
               "teamId": 14,
               "name": "Agave Armada",
               "seed": 6,
-              "score": 0
+              "score": 101.14
             },
-            "winner": "UNDECIDED"
+            "winner": "HOME"
           },
           {
             "home": {
               "teamId": 10,
               "name": "New Kind of Kick",
               "seed": 2,
-              "score": 0
+              "score": 90.54
             },
             "away": {
               "teamId": 4,
               "name": "DET Knights",
               "seed": 4,
-              "score": 0
+              "score": 70.1
             },
-            "winner": "UNDECIDED"
+            "winner": "HOME"
           }
         ]
       },
       {
         "week": 17,
         "title": "Championship",
-        "games": []
+        "games": [
+          {
+            "home": {
+              "teamId": 7,
+              "name": "IRIGHTI",
+              "seed": 1,
+              "score": 0
+            },
+            "away": {
+              "teamId": 10,
+              "name": "New Kind of Kick",
+              "seed": 2,
+              "score": 0
+            },
+            "winner": "UNDECIDED"
+          }
+        ]
       }
     ],
     "teams": [
@@ -2370,6 +2386,14 @@
         "homeProjected": 103.80098756,
         "awayProjected": 107.95431676,
         "reason": "Closest ESPN pregame projection among the semifinal matchups."
+      },
+      {
+        "week": 17,
+        "homeTeamId": 7,
+        "awayTeamId": 10,
+        "homeProjected": 108.13582594,
+        "awayProjected": 109.02820151,
+        "reason": "Championship title matchup."
       }
     ]
   }
